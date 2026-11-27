@@ -425,3 +425,30 @@ class MahasiswaBaru(Mahasiswa):
 
 maba = MahasiswaBaru("Andi", "Informatika", 2025)
 maba.info()
+class Hewan:
+    def suara(self):
+        return "Hewan bersuara"
+
+class Kucing(Hewan):
+    def suara(self):
+        return "Meow"
+
+class Anjing(Hewan):
+    def suara(self):
+        return "Guk guk"
+
+# Semua objek diperlakukan sama sebagai 'Hewan'
+daftar_hewan = [Kucing(), Anjing(), Hewan()]
+
+for h in daftar_hewan:
+    print(h.suara())
+def cetak_suara(hewan):
+    print(hewan.suara())
+
+cetak_suara(Kucing())
+cetak_suara(Anjing())
+def cetak_suara(hewan):
+    print(hewan.suara())
+
+cetak_suara(Kucing())
+cetak_suara(Anjing())
